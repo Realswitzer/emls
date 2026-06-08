@@ -1,0 +1,22 @@
+Thu, Jun 4 • 12:37
+From
+Jay at RepoRanker <noreply@reporanker.com>
+Sender
+postmaster@cio147543.reporanker.com
+To
+switzr@tuta.io
+Subject
+unreviewed code
+
+hi vy,
+
+you pushed code this week. someone somewhere is going to use it... and you probably have no idea if the structure makes sense to them, if the README actually helps, or if there's something obvious you're missing.
+
+i built RepoRanker to close that gap. submit your repo and real developers review it — detailed feedback on your actual build. the 800 character minimum kills any "looks good" noise before it starts. GitHub OAuth keeps every reviewer accountable, since anonymity is stripped away and people have to stand behind what they write.
+
+free to submit. free to review. the leaderboard keeps your repo discoverable long after launch day.
+
+two minutes: reporanker.com
+
+Jay
+Founder, RepoRanker

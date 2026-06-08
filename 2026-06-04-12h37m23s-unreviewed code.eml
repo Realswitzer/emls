@@ -1,0 +1,81 @@
+Authentication-Results: w10.tutanota.de (dis=neutral; info=dmarc domain policy);
+	dmarc=pass (dis=neutral p=quarantine; aspf=r; adkim=r; pSrc=domain) header.from=reporanker.com;
+	dkim=pass header.d=cio147543.reporanker.com header.s=cio header.b=UrqDX5go
+Received: from mail.w13.tutanota.de ([fd:ac:0:0:0:0:e:13])
+        by tutadb.w10.tutanota.de
+        with SMTP (SubEthaSMTP 3.1.7) id MPZHCMS5
+        for switzr@tuta.io;
+        Thu, 04 Jun 2026 14:37:23 +0200 (CEST)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=159.112.241.119; helo=v5119.v5c4dda55.use4.send.mailgun.net; envelope-from=postmaster@cio147543.reporanker.com; receiver=tuta.io 
+Received: from v5119.v5c4dda55.use4.send.mailgun.net (v5119.v5c4dda55.use4.send.mailgun.net [159.112.241.119])
+	by mail.w13.tutanota.de (Postfix) with ESMTPS id CAC90148346AB
+	for <switzr@tuta.io>; Thu,  4 Jun 2026 14:37:22 +0200 (CEST)
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=cio147543.reporanker.com; q=dns/txt; s=cio; t=1780576641; x=1780583841;
+ h=Message-Id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: Sender;
+ bh=reutTaBqs2NQosa1hIa/MJU/2HZxWE9PDNAlrElx2vw=;
+ b=UrqDX5go4Cz5sWZY1kUyMELogCUnzm79fo9JiMx+Rg1P6TRBnmBHXf5Vw1CnT/sDs4CUFqEC4Juj/HKs34sZuphQwnzaJ3T4aRx9Mtzg0KfNjRk57UUhp0vK20tBwfBlpre8ANV/cmJZaS4TMfjpkniPkp34BtojbEF2jG6S+gVVtQIz5pfJO3vGxV9mq33CCS6mPC/0Z9Y+c1J8pXP4uvCJiy39d3V2RWNOo+lpHaaoEaaO+0SiIg3mNkXHp4MJ6tfa5estq5DiPxVHFBFpG4X5YTpKf+KAU3ZWPSsmiv/R5Sg5sFzKj/dEdgBQRIV0BglMSOEUwhQIi6A2opUkUg==
+X-Mailgun-Sid: WyJlZmU5NyIsInN3aXR6ckB0dXRhLmlvIiwiYjdhZjVmIl0=
+Received: by 59cdefbfe0d325d29f108975049b07d10b34f49246a856308c625a67c3911696 with HTTP
+ id 6a217181593e4b79f2032fe0; Thu, 04 Jun 2026 12:37:21 GMT
+X-Mailgun-Sending-Ip: 159.112.241.119
+Date: Thu, 04 Jun 2026 12:37:21 +0000
+Mime-Version: 1.0
+Subject: unreviewed code
+From: Jay at RepoRanker <noreply@reporanker.com>
+To: switzr@tuta.io
+X-Mailgun-Track-Opens: false
+X-Mailgun-Dkim: true
+X-Mailgun-Native-Send: true
+X-Mailgun-Track-Clicks: false
+X-Mailer: Customer.io (RNW1DQUAAZ6So1Bs-uCI317OcHGyyA==;
+ +https://whatis.customeriomail.com)
+X-Report-Abuse-To: badactor@customer.io
+X-Mailgun-Variables: {"email_id": "RNW1DQUAAZ6So1Bs-uCI317OcHGyyA=="}
+Message-Id: <20260604123721.4346b7967477dcd2@cio147543.reporanker.com>
+Content-Type: multipart/related; boundary="------------79Bu5A16qPEYcVIZL@tutanota"
+
+--------------79Bu5A16qPEYcVIZL@tutanota
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: base64
+
+PGRpdiBzdHlsZT0iZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LC
+dTZWdvZSBVSScsc2Fucy1zZXJpZjsgbWF4LXdpZHRoOiA1NjBweDsgY29sb3I6ICMxMTE7IHBhZGRp
+bmc6IDI0cHg7Ij4KPHAgc3R5bGU9ImZvbnQtc2l6ZTogMTRweDsgbGluZS1oZWlnaHQ6IDEuNzsgY2
+9sb3I6ICMxMTE7IG1hcmdpbjogMCAwIDE0cHg7Ij5oaSB2eSw8L3A+CjxwIHN0eWxlPSJmb250LXNp
+emU6IDE0cHg7IGxpbmUtaGVpZ2h0OiAxLjc7IGNvbG9yOiAjMTExOyBtYXJnaW46IDAgMCAxNHB4Oy
+I+eW91IHB1c2hlZCBjb2RlIHRoaXMgd2Vlay4gc29tZW9uZSBzb21ld2hlcmUgaXMgZ29pbmcgdG8g
+dXNlIGl0Li4uIGFuZCB5b3UgcHJvYmFibHkgaGF2ZSBubyBpZGVhIGlmIHRoZSBzdHJ1Y3R1cmUgbW
+FrZXMgc2Vuc2UgdG8gdGhlbSwgaWYgdGhlIFJFQURNRSBhY3R1YWxseSBoZWxwcywgb3IgaWYgdGhl
+cmUncyBzb21ldGhpbmcgb2J2aW91cyB5b3UncmUgbWlzc2luZy48L3A+CjxwIHN0eWxlPSJmb250LX
+NpemU6IDE0cHg7IGxpbmUtaGVpZ2h0OiAxLjc7IGNvbG9yOiAjMTExOyBtYXJnaW46IDAgMCAxNHB4
+OyI+aSBidWlsdCA8YSBocmVmPSJodHRwczovL2VtYWlsLnJlcG9yYW5rZXIuY29tL2UvYy9leUpsYl
+dGcGJGOXBaQ0k2SWxKT1Z6RkVVVlZCUVZvMlUyOHhRbk10ZFVOSk16RTNUMk5JUjNsNVFUMDlJaXdp
+YUhKbFppSTZJbWgwZEhCek9pOHZkM2QzTG5KbGNHOXlZVzVyWlhJdVkyOXRJaXdpYVc1MFpYSnVZV3
+dpT2lKa05XSTFNR1F3TXpnek0yRTVOR1k1TURVaUxDSnNhVzVyWDJsa0lqbzRmUS81NGQ3NzZjNjY2
+NThmZmY2Nzc0OGUxYjg5M2U3MjlhOGNjMzUzNDI1NzdlYjY2MDE2ZWYxMGM5NTA5NjBhYzFmIiBzdH
+lsZT0iY29sb3I6ICMzYjgyZjY7IiByZWw9Im5vb3BlbmVyIG5vcmVmZXJyZXIiIHRhcmdldD0iX2Js
+YW5rIj5SZXBvUmFua2VyPC9hPiB0byBjbG9zZSB0aGF0IGdhcC4gc3VibWl0IHlvdXIgcmVwbyBhbm
+QgcmVhbCBkZXZlbG9wZXJzIHJldmlldyBpdCDigJQgZGV0YWlsZWQgZmVlZGJhY2sgb24geW91ciBh
+Y3R1YWwgYnVpbGQuIHRoZSA4MDAgY2hhcmFjdGVyIG1pbmltdW0ga2lsbHMgYW55ICJsb29rcyBnb2
+9kIiBub2lzZSBiZWZvcmUgaXQgc3RhcnRzLiBHaXRIdWIgT0F1dGgga2VlcHMgZXZlcnkgcmV2aWV3
+ZXIgYWNjb3VudGFibGUsIHNpbmNlIGFub255bWl0eSBpcyBzdHJpcHBlZCBhd2F5IGFuZCBwZW9wbG
+UgaGF2ZSB0byBzdGFuZCBiZWhpbmQgd2hhdCB0aGV5IHdyaXRlLjwvcD4KPHAgc3R5bGU9ImZvbnQt
+c2l6ZTogMTRweDsgbGluZS1oZWlnaHQ6IDEuNzsgY29sb3I6ICMxMTE7IG1hcmdpbjogMCAwIDE0cH
+g7Ij5mcmVlIHRvIHN1Ym1pdC4gZnJlZSB0byByZXZpZXcuIHRoZSBsZWFkZXJib2FyZCBrZWVwcyB5
+b3VyIHJlcG8gZGlzY292ZXJhYmxlIGxvbmcgYWZ0ZXIgbGF1bmNoIGRheS48L3A+CjxwIHN0eWxlPS
+Jmb250LXNpemU6IDE0cHg7IGxpbmUtaGVpZ2h0OiAxLjc7IGNvbG9yOiAjMTExOyBtYXJnaW46IDAg
+MCAxNHB4OyI+dHdvIG1pbnV0ZXM6IDxhIGhyZWY9Imh0dHBzOi8vZW1haWwucmVwb3Jhbmtlci5jb2
+0vZS9jL2V5SmxiV0ZwYkY5cFpDSTZJbEpPVnpGRVVWVkJRVm8yVTI4eFFuTXRkVU5KTXpFM1QyTklS
+M2w1UVQwOUlpd2lhSEpsWmlJNkltaDBkSEJ6T2k4dmQzZDNMbkpsY0c5eVlXNXJaWEl1WTI5dElpd2
+lhVzUwWlhKdVlXd2lPaUprTldJMU1HUXdNemd6TTJFNU5HWTVNRFVpTENKc2FXNXJYMmxrSWpvNGZR
+LzU0ZDc3NmM2NjY1OGZmZjY3NzQ4ZTFiODkzZTcyOWE4Y2MzNTM0MjU3N2ViNjYwMTZlZjEwYzk1MD
+k2MGFjMWYiIHN0eWxlPSJjb2xvcjogIzNiODJmNjsiIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciIg
+dGFyZ2V0PSJfYmxhbmsiPnJlcG9yYW5rZXIuY29tPC9hPjwvcD4KPHAgc3R5bGU9ImZvbnQtc2l6ZT
+ogMTRweDsgbGluZS1oZWlnaHQ6IDEuNzsgY29sb3I6ICMxMTE7IG1hcmdpbjogMCAwIDE0cHg7Ij5K
+YXk8YnI+Rm91bmRlciwgUmVwb1JhbmtlcjwvcD4KPC9kaXY+CjxpbWcgc3JjPSJodHRwczovL2VtYW
+lsLnJlcG9yYW5rZXIuY29tL2Uvby9leUpsYldGcGJGOXBaQ0k2SWxKT1Z6RkVVVlZCUVZvMlUyOHhR
+bk10ZFVOSk16RTNUMk5JUjNsNVFUMDlJbjA9IiBzdHlsZT0iaGVpZ2h0OiAxcHggIWltcG9ydGFudD
+sgbWF4LWhlaWdodDogMXB4ICFpbXBvcnRhbnQ7IG1heC13aWR0aDogMTAwJTsgd2lkdGg6IDFweCAh
+aW1wb3J0YW50OyBkaXNwbGF5OiBub25lICFpbXBvcnRhbnQ7IiBhbHQ9IiI+
+
+--------------79Bu5A16qPEYcVIZL@tutanota--
